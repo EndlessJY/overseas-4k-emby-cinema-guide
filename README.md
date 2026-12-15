@@ -12,6 +12,7 @@
 
 - 🎛️ **[Apple TV 4K Emby Client Benchmark (2026)](./docs/apple-tv-4k-player-benchmark-2026.md)** — Cold start, Dolby Vision Profile 5/8, eARC Atmos, and ASS subtitles across Infuse Pro Direct Mode, SenPlayer, Forward, and VidHub.
 - 🛠️ **[Emby 403 / 404 & 4K Buffering Troubleshooting Checklist](./docs/emby-403-404-troubleshooting.md)** — Fixing HTTP 403/404, 100Mbps smart TV Ethernet bottlenecks, and router split-routing.
+- 📺 **[Android TV / Sony BRAVIA / Shield TV MPV Tuning Guide (2026)](./docs/android-tv-yamby-mpv-tuning.md)** — Yamby & AfuseKt MPV hardware decoding, `libass` ASS subtitles, eARC passthrough, and 100Mbps TV Ethernet fixes.
 
 ---
 
