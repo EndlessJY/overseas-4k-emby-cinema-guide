@@ -1,6 +1,6 @@
 # 🎬 Overseas 4K Home Cinema & Emby Client Guide (2026) · 海外华人 4K 家庭影院与 Emby 播放器调优指南
 
-> A practical bilingual reference for overseas households and home-cinema enthusiasts using **Apple TV 4K**, **Infuse Pro**, **SenPlayer**, **Forward**, **VidHub**, **Yamby**, and **Google TV / Sony BRAVIA** to configure native 4K Dolby Vision & Dolby Atmos playback.
+> A practical bilingual reference for overseas households and home-cinema enthusiasts using **Apple TV 4K**, **Infuse Pro**, **SenPlayer**, **Forward**, **AfuseKt**, **Yamby**, and **Google TV / Sony BRAVIA** to configure native 4K Dolby Vision & Dolby Atmos playback.
 >
 > 面向北美、欧洲、澳洲、日韩与新加坡海外家庭的客厅 4K 影音实测笔记、播放器对比与排错参考。
 
@@ -10,9 +10,10 @@
 
 ## 📚 Repository Deep-Dive Guides (2026)
 
-- 🎛️ **[Apple TV 4K Emby Client Benchmark (2026)](./docs/apple-tv-4k-player-benchmark-2026.md)** — Cold start, Dolby Vision Profile 5/8, eARC Atmos, and ASS subtitles across Infuse Pro Direct Mode, SenPlayer, Forward, and VidHub.
+- 🎛️ **[Apple TV 4K Emby Client Benchmark (2026)](./docs/apple-tv-4k-player-benchmark-2026.md)** — Cold start, Dolby Vision Profile 5/8, eARC Atmos, and ASS subtitles across Infuse Pro Direct Mode, SenPlayer, and Forward.
 - 🛠️ **[Emby 403 / 404 & 4K Buffering Troubleshooting Checklist](./docs/emby-403-404-troubleshooting.md)** — Fixing HTTP 403/404, 100Mbps smart TV Ethernet bottlenecks, and router split-routing.
 - 📺 **[Android TV / Sony BRAVIA / Shield TV MPV Tuning Guide (2026)](./docs/android-tv-yamby-mpv-tuning.md)** — Yamby & AfuseKt MPV hardware decoding, `libass` ASS subtitles, eARC passthrough, and 100Mbps TV Ethernet fixes.
+- 🎥 **[Dolby Vision Profile 5/7/8 & HDMI 2.1 eARC Checklist (2026)](./docs/dolby-vision-profile5-8-earc-checklist.md)** — Avoiding washed-out DV menus, eARC Atmos passthrough, and 100Mbps Ethernet bottlenecks.
 
 ---
 
@@ -21,7 +22,7 @@
 | Platform | Top Pick | Best Alternative | Key Tuning Tip |
 | :--- | :--- | :--- | :--- |
 | **Apple TV 4K (tvOS)** | **Infuse Pro** (Direct Mode) | **SenPlayer** / **Forward** | Enable *Direct Mode* (no local metadata indexing) + *Match Dynamic Range & Frame Rate* |
-| **iPhone / iPad / Mac** | **SenPlayer** | **Infuse Pro** / **VidHub** | Fast startup & responsive timeline scrubbing with native ASS/SSA subtitle rendering |
+| **iPhone / iPad / Mac** | **SenPlayer** | **Infuse Pro** / **Forward** | Fast startup & responsive timeline scrubbing with native ASS/SSA subtitle rendering |
 | **Android TV / Sony BRAVIA / Shield** | **Yamby** | **AfuseKt** | Switch playback core to **MPV** + enable Hardware Decoding + Audio Passthrough |
 | **Windows / macOS Desktop** | **SenPlayer / Emby Theater** | **Hills / Yamby** | Use native hardware decoding for 4K HDR10 / Dolby Vision tone-mapping |
 
