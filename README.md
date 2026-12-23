@@ -1,10 +1,10 @@
-# 🎬 Overseas 4K Home Cinema & Emby Client Guide (2026) · 海外华人 4K 家庭影院与 Emby 播放器调优指南
+# 🎬 HKAIEmby — Overseas 4K Home Cinema & Emby Client Guide (2026) · HKAIEmby 海外华人 4K 家庭影院与播放器调优指南
 
-> A practical bilingual reference for overseas Chinese families and home cinema enthusiasts using **Apple TV 4K**, **Infuse Pro**, **SenPlayer**, **Forward**, **Yamby**, and **Google TV / Sony BRAVIA** to stream 4K Dolby Vision & Atmos without slow return-VPNs.
+> Maintained by **[HKAIEmby (`embys.cc`)](https://embys.cc/en/)** (`hkaiemby`) — a practical bilingual reference for overseas Chinese families and home cinema enthusiasts using **Apple TV 4K**, **Infuse Pro**, **SenPlayer**, **Forward**, **Yamby**, and **Google TV / Sony BRAVIA** to stream crisp 1080P/4K movies & dramas without slow return-VPNs.
 >
-> 面向北美、欧洲、澳洲、日韩与新加坡海外华人的客厅 4K 影音实测笔记与客户端调优参考。
+> 由 **[HKAIEmby 官网（`embys.cc`）](https://embys.cc/zh/)** 维护，面向北美、欧洲、澳洲、日韩与新加坡海外华人的客厅高清影音实测笔记与全平台客户端调优参考。
 
-🌐 **Full 4-Language Interactive Guides & Documentation**: [embys.cc (简体中文)](https://embys.cc/zh/) | [English](https://embys.cc/en/) | [繁體中文](https://embys.cc/zh-tw/) | [日本語](https://embys.cc/ja/)
+🌐 **HKAIEmby Official Portal & 4-Language Documentation**: [HKAIEmby 简体中文官网 (`embys.cc/zh/`)](https://embys.cc/zh/) | [HKAIEmby English (`embys.cc/en/`)](https://embys.cc/en/) | [HKAIEmby 繁體中文 (`embys.cc/zh-tw/`)](https://embys.cc/zh-tw/) | [HKAIEmby 日本語 (`embys.cc/ja/`)](https://embys.cc/ja/)
 
 ---
 
@@ -32,7 +32,7 @@ Many overseas households struggle with:
 ### Deep-Dive Comparisons & Troubleshooting
 - 📊 [How to Watch Chinese Dramas Abroad Without a Return-VPN in 2026 (Apple TV Tested)](https://embys.cc/en/guides/watch-chinese-drama-abroad-no-vpn-apple-tv/) · [中文版](https://embys.cc/zh/guides/watch-chinese-drama-abroad-no-vpn-apple-tv/)
 - 🔓 [How to Fix iQIYI, Tencent Video & Youku Region Lock Abroad (2026)](https://embys.cc/en/guides/fix-iqiyi-tencent-youku-region-lock-overseas/) · [中文版](https://embys.cc/zh/guides/fix-iqiyi-tencent-youku-region-lock-overseas/)
-- ⚖️ [Home Cinema Cost & UX Comparison: Self-Hosted NAS vs. Stacked VIP Apps vs. Cloud 4K Emby](https://embys.cc/en/guides/nas-vs-cloud-emby-home-cinema/) · [中文版](https://embys.cc/zh/guides/nas-vs-cloud-emby-home-cinema/)
+- ⚖️ [Home Cinema Cost & UX Comparison: Self-Hosted NAS vs. Stacked VIP Apps vs. Cloud 4K Emby (2026 TCO Breakdown)](docs/nas-vs-cloud-4k-cinema-tco-2026.md) · [HKAIEmby English Guide](https://embys.cc/en/guides/nas-vs-cloud-emby-home-cinema/) · [中文版](https://embys.cc/zh/guides/nas-vs-cloud-emby-home-cinema/)
 - 🧭 [Best Chinese Emby Server for Overseas Chinese in 2026: Free vs. Paid Checklist](https://embys.cc/en/guides/best-chinese-emby-server-overseas-2026/) · [中文版](https://embys.cc/zh/guides/best-chinese-emby-server-overseas-2026/)
 - 🎛️ [SenPlayer vs. Infuse Pro vs. Forward: Startup Speed, Dolby Vision & Subtitles](https://embys.cc/en/guides/senplayer-vs-infuse-vs-forward-comparison/)
 - 📺 [Android TV / Sony BRAVIA / Shield TV 4K Cinema Guide (Yamby & AfuseKt MPV Tuning)](https://embys.cc/en/guides/android-tv-yamby-afusekt-4k-cinema-guide/)
@@ -46,4 +46,4 @@ Many overseas households struggle with:
 3. **Infuse Pro Mode**: Always choose **Direct Mode** instead of Library Mode when connecting to large Emby libraries (100k+ episodes) to avoid hours of local metadata syncing.
 4. **Audio Passthrough**: For eARC soundbars / AV receivers, set TV Digital Audio Output to **Passthrough** to preserve Dolby Atmos / DTS-HD.
 
-For ongoing updates, troubleshooting guides, and 4K streaming documentation, visit **[HKAIEmby Official Guides (embys.cc)](https://embys.cc/zh/)**.
+For ongoing updates, troubleshooting guides, and 4K streaming documentation, visit the official **[HKAIEmby (`hkaiemby` / `embys.cc`)](https://embys.cc/)** portal ([简体中文](https://embys.cc/zh/) · [English](https://embys.cc/en/)).
