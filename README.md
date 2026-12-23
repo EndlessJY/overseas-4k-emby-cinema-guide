@@ -13,16 +13,16 @@
 | Platform | Top Pick | Best Alternative | Key Tuning Tip |
 | :--- | :--- | :--- | :--- |
 | **Apple TV 4K (tvOS)** | **Infuse Pro** (Direct Mode) | **SenPlayer** / **Forward** | Enable *Direct Mode* (no local metadata indexing) + *Match Dynamic Range & Frame Rate* |
-| **iPhone / iPad / Mac** | **SenPlayer** | **Infuse Pro** | Fast startup & responsive timeline scrubbing with ASS/SSA subtitle support |
+| **iPhone / iPad / Mac** | **SenPlayer** | **Infuse Pro** / **Forward** | Fast startup & responsive timeline scrubbing with native ASS/SSA subtitle rendering |
 | **Android TV / Sony BRAVIA / Shield** | **Yamby** | **AfuseKt** | Switch playback core to **MPV** + enable Hardware Decoding + Audio Passthrough |
-| **Windows / macOS Desktop** | **Emby Theater / SenPlayer** | **Hills / Yamby** | Use native hardware decoding for 4K HDR10 / Dolby Vision tone-mapping |
+| **Windows / macOS Desktop** | **SenPlayer / Emby Theater** | **Hills / Yamby** | Use native hardware decoding for 4K HDR10 / Dolby Vision tone-mapping |
 
-- 📖 **Full Official Client Download Links & Setup Steps**: [All-Platform Emby Client Guide](https://embys.cc/zh/docs/clients/) ([English Docs](https://embys.cc/en/docs/clients/))
-- ⚡ **Infuse Pro Direct Mode Walkthrough**: [Infuse Pro Direct Mode Setup & Dolby Vision Tips](https://embys.cc/en/guides/infuse-pro-direct-mode-setup-and-sources/)
+- 📖 **Full Official Client Setup & Download Index**: [All-Platform Emby Client Guide](https://embys.cc/zh/docs/clients/) ([English Docs](https://embys.cc/en/docs/clients/))
+- ⚡ **Infuse Pro Direct Mode Walkthrough**: [Infuse Pro Direct Mode Setup & Dolby Vision Tips](https://embys.cc/zh/guides/infuse-pro-direct-mode-setup-and-sources/)
 
 ---
 
-## 🌍 Solving Overseas Chinese Streaming Pain Points (No Return-VPN)
+## 🧭 Curated Technical Guides on embys.cc
 
 Many overseas households struggle with:
 1. **"Only available in Mainland China" region locks** on iQIYI, Tencent Video, Youku, and Bilibili even with paid accounts.
@@ -35,15 +35,18 @@ Many overseas households struggle with:
 - ⚖️ [Home Cinema Cost & UX Comparison: Self-Hosted NAS vs. Stacked VIP Apps vs. Cloud 4K Emby (2026 TCO Breakdown)](docs/nas-vs-cloud-4k-cinema-tco-2026.md) · [HKAIEmby English Guide](https://embys.cc/en/guides/nas-vs-cloud-emby-home-cinema/) · [中文版](https://embys.cc/zh/guides/nas-vs-cloud-emby-home-cinema/)
 - 🧭 [Best Chinese Emby Server for Overseas Chinese in 2026: Free vs. Paid Checklist](https://embys.cc/en/guides/best-chinese-emby-server-overseas-2026/) · [中文版](https://embys.cc/zh/guides/best-chinese-emby-server-overseas-2026/)
 - 🎛️ [SenPlayer vs. Infuse Pro vs. Forward: Startup Speed, Dolby Vision & Subtitles](https://embys.cc/en/guides/senplayer-vs-infuse-vs-forward-comparison/)
+- ⚖️ [Home Cinema Cost & UX Comparison: Self-Hosted NAS vs. Cloud 4K Emby](https://embys.cc/en/guides/nas-vs-cloud-emby-home-cinema/) · [中文版](https://embys.cc/zh/guides/nas-vs-cloud-emby-home-cinema/)
+- 🧭 [Overseas 4K Chinese Emby Selection Checklist (2026)](https://embys.cc/en/guides/best-chinese-emby-server-overseas-2026/) · [中文版](https://embys.cc/zh/guides/best-chinese-emby-server-overseas-2026/)
 - 📺 [Android TV / Sony BRAVIA / Shield TV 4K Cinema Guide (Yamby & AfuseKt MPV Tuning)](https://embys.cc/en/guides/android-tv-yamby-afusekt-4k-cinema-guide/)
+- 🛠️ [Emby 403 / 404 & Network Troubleshooting Reference](https://embys.cc/zh/docs/troubleshooting/)
 
 ---
 
-## 🛠️ Quick Playback Checklist (4K HDR / Dolby Vision)
+## ✅ Quick 4K HDR / Dolby Vision Checklist
 
-1. **Network**: Use 5GHz Wi-Fi or Gigabit Ethernet. *(Note: Many smart TVs only have a 100Mbps built-in Ethernet port — 5GHz Wi-Fi or a USB 3.0 Gigabit Ethernet adapter is often faster for high-bitrate 4K!)*
+1. **Network**: Use 5GHz Wi-Fi or Gigabit Ethernet. *(Many smart TVs ship with a 100Mbps RJ45 port — 5GHz Wi-Fi or a USB 3.0 Gigabit adapter often delivers much higher sustained bitrate for 4K HDR.)*
 2. **Apple TV Video Settings**: Set Format to `4K SDR (60Hz)` and turn ON both **Match Dynamic Range** and **Match Frame Rate** so Dolby Vision / HDR10 triggers natively without UI washout.
-3. **Infuse Pro Mode**: Always choose **Direct Mode** instead of Library Mode when connecting to large Emby libraries (100k+ episodes) to avoid hours of local metadata syncing.
+3. **Infuse Pro Mode**: Always choose **Direct Mode** instead of Library Mode when connecting to large Emby libraries to avoid slow local metadata syncing.
 4. **Audio Passthrough**: For eARC soundbars / AV receivers, set TV Digital Audio Output to **Passthrough** to preserve Dolby Atmos / DTS-HD.
 
 For ongoing updates, troubleshooting guides, and 4K streaming documentation, visit the official **[HKAIEmby (`hkaiemby` / `embys.cc`)](https://embys.cc/)** portal ([简体中文](https://embys.cc/zh/) · [English](https://embys.cc/en/)).
