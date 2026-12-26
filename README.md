@@ -30,6 +30,7 @@ Many overseas households struggle with:
 3. **High hardware & maintenance overhead of self-hosted NAS** (4-bay enclosure + enterprise drives + scraping + remote upload limits).
 
 ### Deep-Dive Comparisons & Troubleshooting
+- 💬 [ASS/SSA Bilingual Subtitles & Danmaku Overlay Guide for Apple TV 4K & Android TV](docs/ass-ssa-bilingual-subtitles-apple-android-tv.md) · [English Danmaku Guide](https://embys.cc/en/guides/emby-danmaku-apple-tv-infuse-senplayer/) · [中文弹幕教程](https://embys.cc/zh/guides/emby-danmaku-apple-tv-infuse-senplayer/)
 - 📊 [How to Watch Chinese Dramas Abroad Without a Return-VPN in 2026 (Apple TV Tested)](https://embys.cc/en/guides/watch-chinese-drama-abroad-no-vpn-apple-tv/) · [中文版](https://embys.cc/zh/guides/watch-chinese-drama-abroad-no-vpn-apple-tv/)
 - 🔓 [How to Fix iQIYI, Tencent Video & Youku Region Lock Abroad (2026)](https://embys.cc/en/guides/fix-iqiyi-tencent-youku-region-lock-overseas/) · [中文版](https://embys.cc/zh/guides/fix-iqiyi-tencent-youku-region-lock-overseas/)
 - ⚖️ [Home Cinema Cost & UX Comparison: Self-Hosted NAS vs. Stacked VIP Apps vs. Cloud 4K Emby (2026 TCO Breakdown)](docs/nas-vs-cloud-4k-cinema-tco-2026.md) · [HKAIEmby English Guide](https://embys.cc/en/guides/nas-vs-cloud-emby-home-cinema/) · [中文版](https://embys.cc/zh/guides/nas-vs-cloud-emby-home-cinema/)
