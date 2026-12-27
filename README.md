@@ -30,6 +30,7 @@ Many overseas households struggle with:
 3. **High hardware & maintenance overhead of self-hosted NAS** (4-bay enclosure + enterprise drives + scraping + remote upload limits).
 
 ### Deep-Dive Comparisons & Troubleshooting
+- 🌏 [Overseas Chinese Apple TV 4K Living-Room Cinema Guide (Infuse Direct Mode vs. SenPlayer vs. Forward & Proxy Bypass)](docs/overseas-chinese-apple-tv-4k-direct-cinema-guide.md) · [Apple TV Guide](https://embys.cc/en/guides/apple-tv-infuse-senplayer-guide/) · [Player Comparison](https://embys.cc/en/guides/senplayer-vs-infuse-vs-forward-comparison/)
 - 🥽 [Apple Vision Pro, MacBook XDR & OLED TV 4K Cinema + Infuse 403 Fix](docs/apple-vision-pro-macbook-xdr-oled-4k-cinema.md) · [English Hardware Guide](https://embys.cc/en/guides/apple-vision-pro-macbook-oled-tv-emby-cinema/) · [Infuse 403 Fix Guide](https://embys.cc/en/guides/fix-infuse-emby-403-error-buffering-guide/) · [中文排障指南](https://embys.cc/zh/guides/fix-infuse-emby-403-error-buffering-guide/)
 - 💬 [ASS/SSA Bilingual Subtitles & Danmaku Overlay Guide for Apple TV 4K & Android TV](docs/ass-ssa-bilingual-subtitles-apple-android-tv.md) · [English Danmaku Guide](https://embys.cc/en/guides/emby-danmaku-apple-tv-infuse-senplayer/) · [中文弹幕教程](https://embys.cc/zh/guides/emby-danmaku-apple-tv-infuse-senplayer/)
 - 📊 [How to Watch Chinese Dramas Abroad Without a Return-VPN in 2026 (Apple TV Tested)](https://embys.cc/en/guides/watch-chinese-drama-abroad-no-vpn-apple-tv/) · [中文版](https://embys.cc/zh/guides/watch-chinese-drama-abroad-no-vpn-apple-tv/)
