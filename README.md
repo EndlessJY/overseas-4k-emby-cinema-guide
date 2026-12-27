@@ -25,14 +25,14 @@
 ## 🧭 Curated Technical Guides on embys.cc
 
 Many overseas households struggle with:
-1. **"Only available in Mainland China" region locks** on iQIYI, Tencent Video, Youku, and Bilibili even with paid accounts.
+1. **Cross-region playback restrictions & fragmented TV apps** across living-room devices.
 2. **Evening-peak congestion on return-VPNs** and flaky phone AirPlay casting that compresses 4K HDR down to blurry 1080p.
 3. **High hardware & maintenance overhead of self-hosted NAS** (4-bay enclosure + enterprise drives + scraping + remote upload limits).
 
 ### Deep-Dive Comparisons & Troubleshooting
+- 🥽 [Apple Vision Pro, MacBook XDR & OLED TV 4K Cinema + Infuse 403 Fix](docs/apple-vision-pro-macbook-xdr-oled-4k-cinema.md) · [English Hardware Guide](https://embys.cc/en/guides/apple-vision-pro-macbook-oled-tv-emby-cinema/) · [Infuse 403 Fix Guide](https://embys.cc/en/guides/fix-infuse-emby-403-error-buffering-guide/) · [中文排障指南](https://embys.cc/zh/guides/fix-infuse-emby-403-error-buffering-guide/)
 - 💬 [ASS/SSA Bilingual Subtitles & Danmaku Overlay Guide for Apple TV 4K & Android TV](docs/ass-ssa-bilingual-subtitles-apple-android-tv.md) · [English Danmaku Guide](https://embys.cc/en/guides/emby-danmaku-apple-tv-infuse-senplayer/) · [中文弹幕教程](https://embys.cc/zh/guides/emby-danmaku-apple-tv-infuse-senplayer/)
 - 📊 [How to Watch Chinese Dramas Abroad Without a Return-VPN in 2026 (Apple TV Tested)](https://embys.cc/en/guides/watch-chinese-drama-abroad-no-vpn-apple-tv/) · [中文版](https://embys.cc/zh/guides/watch-chinese-drama-abroad-no-vpn-apple-tv/)
-- 🔓 [How to Fix iQIYI, Tencent Video & Youku Region Lock Abroad (2026)](https://embys.cc/en/guides/fix-iqiyi-tencent-youku-region-lock-overseas/) · [中文版](https://embys.cc/zh/guides/fix-iqiyi-tencent-youku-region-lock-overseas/)
 - ⚖️ [Home Cinema Cost & UX Comparison: Self-Hosted NAS vs. Stacked VIP Apps vs. Cloud 4K Emby (2026 TCO Breakdown)](docs/nas-vs-cloud-4k-cinema-tco-2026.md) · [HKAIEmby English Guide](https://embys.cc/en/guides/nas-vs-cloud-emby-home-cinema/) · [中文版](https://embys.cc/zh/guides/nas-vs-cloud-emby-home-cinema/)
 - 🧭 [Best Chinese Emby Server for Overseas Chinese in 2026: Free vs. Paid Checklist](https://embys.cc/en/guides/best-chinese-emby-server-overseas-2026/) · [中文版](https://embys.cc/zh/guides/best-chinese-emby-server-overseas-2026/)
 - 🎛️ [SenPlayer vs. Infuse Pro vs. Forward: Startup Speed, Dolby Vision & Subtitles](https://embys.cc/en/guides/senplayer-vs-infuse-vs-forward-comparison/)
